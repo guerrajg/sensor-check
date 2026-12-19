@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grabador de sensores</title>
+  <link rel="stylesheet" href="../nivel/style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+
+<body>
+  <main class="page">
+
+    <header>
+      <h1>Grabador de sensores</h1>
+    </header>
+
+    <!-- SENSORS -->
+    <section class="panel">
+      <button id="enableButton" class="button button-primary">Activar sensores</button>
+      <p id="sensorMessage" class="message"></p>
+    </section>
+
+    <!-- SESSION DATA -->
+    <section class="panel">
+      <h2 class="panel-title">Datos de la sesión</h2>
+      <label class="field">
+        Nombre del celular
+        <input id="deviceName" type="text" placeholder="Ej: Pixel 7 A">
+      </label>
+      <label class="field">
+        Plataforma
+        <select id="platformSelect"></select>
+      </label>
+      <label class="field">
+        Protocolo (qué vas a hacer)
+        <input id="protocolInput" type="text" placeholder="Ej: quieto, boca arriba, sobre la mesa">
+      </label>
+      <label class="field field-inline">
+        <input id="invertCheckbox" type="checkbox">
+        Invertir signos del acelerómetro (iPhone)
+      </label>
+    </section>
+
+    <!-- RECORDING -->
+    <section class="panel">
+      <h2 class="panel-title">Grabación</h2>
+      <div class="button-row">
+        <button id="startButton" class="button button-primary" disabled>Empezar</button>
+        <button id="stopButton" class="button" disabled>Detener</button>
+      </div>
+      <p id="statusMessage" class="message"></p>
+
+      <dl class="readouts">
+        <div class="readout"><dt>Lecturas</dt><dd id="statCount">—</dd></div>
+        <div class="readout"><dt>Frecuencia</dt><dd id="statRate">—</dd></div>
+        <div class="readout"><dt>Duración</dt><dd id="statDuration">—</dd></div>
+        <div class="readout"><dt>Mayor salto de tiempo</dt><dd id="statGap">—</dd></div>
+      </dl>
+    </section>
+
+    <!-- FILE -->
+    <section class="panel">
+      <h2 class="panel-title">Archivo</h2>
+      <p id="validationMessage" class="message"></p>
+      <ul id="errorList" class="error-list"></ul>
+      <button id="downloadButton" class="button" disabled>Descargar JSON</button>
+    </section>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="texts.js"></script>
+  <script src="recorder.js"></script>
+  <script src="spec002.js"></script>
+  <script src="validator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+/* TEXT INPUTS */
+input[type="text"] {
+  padding: 10px;
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-background);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+input[type="text"]:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+
+/* ERROR LIST */
+.error-list {
+  margin: 0;
+  padding-left: var(--space-large);
+  color: var(--color-far);
+  font-size: var(--font-size-small);
+}
+
+.error-list:empty {
+  display: none;
+}
